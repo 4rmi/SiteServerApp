@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CRUD.Backend/CRUD.Backend.csproj" />
+  <Project Path="CRUD.Frontend/CRUD.Frontend.csproj" />
+  <Project Path="CRUD.Shared/CRUD.Shared.csproj" />
+</Solution>

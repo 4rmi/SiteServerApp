@@ -1,0 +1,14 @@
+CREATE TABLE Ticket (
+	Id INT IDENTITY(1,1) PRIMARY KEY,
+	Eco INT UNIQUE NOT NULL, 
+	Store VARCHAR(255) NOT NULL, 
+	Observations VARCHAR(255), 
+	Assignee VARCHAR(255) NOT NULL,
+	OriginDate DATE DEFAULT GETDATE(), 
+	EndDate DATE , 
+	Problem VARCHAR NOT NULL,
+	Solution VARCHAR NOT NULL,
+	Validation VARCHAR NOT NULL
+); 
+
+select * from Ticket;

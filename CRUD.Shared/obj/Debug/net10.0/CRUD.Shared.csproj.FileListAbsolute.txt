@@ -1,0 +1,11 @@
+D:\Army\Csharp\SiteServerApp\CRUD.Shared\bin\Debug\net10.0\CRUD.Shared.deps.json
+D:\Army\Csharp\SiteServerApp\CRUD.Shared\bin\Debug\net10.0\CRUD.Shared.dll
+D:\Army\Csharp\SiteServerApp\CRUD.Shared\bin\Debug\net10.0\CRUD.Shared.pdb
+D:\Army\Csharp\SiteServerApp\CRUD.Shared\obj\Debug\net10.0\CRUD.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\Army\Csharp\SiteServerApp\CRUD.Shared\obj\Debug\net10.0\CRUD.Shared.AssemblyInfoInputs.cache
+D:\Army\Csharp\SiteServerApp\CRUD.Shared\obj\Debug\net10.0\CRUD.Shared.AssemblyInfo.cs
+D:\Army\Csharp\SiteServerApp\CRUD.Shared\obj\Debug\net10.0\CRUD.Shared.csproj.CoreCompileInputs.cache
+D:\Army\Csharp\SiteServerApp\CRUD.Shared\obj\Debug\net10.0\CRUD.Shared.dll
+D:\Army\Csharp\SiteServerApp\CRUD.Shared\obj\Debug\net10.0\refint\CRUD.Shared.dll
+D:\Army\Csharp\SiteServerApp\CRUD.Shared\obj\Debug\net10.0\CRUD.Shared.pdb
+D:\Army\Csharp\SiteServerApp\CRUD.Shared\obj\Debug\net10.0\ref\CRUD.Shared.dll
